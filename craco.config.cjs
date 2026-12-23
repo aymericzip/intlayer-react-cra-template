@@ -11,21 +11,6 @@ module.exports = {
       plugin: intlayerCracoPlugin,
     },
   ],
-  webpack: {
-    configure: (webpackConfig) => {
-      webpackConfig.module.rules.forEach((rule) => {
-        if (rule.oneOf) {
-          rule.oneOf.unshift({
-            test: /\.m?js/,
-            resolve: {
-              fullySpecified: false,
-            },
-          });
-        }
-      });
-      return webpackConfig;
-    },
-  },
   style: {
     postcss: {
       plugins: [

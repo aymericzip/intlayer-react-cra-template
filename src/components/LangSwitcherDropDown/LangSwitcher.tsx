@@ -13,7 +13,7 @@ const ButtonItem: FC<ButtonHTMLAttributes<HTMLButtonElement>> = ({
   <div className="w-full border-gray-50 p-0.5">
     <button
       data-mode="system"
-      className="my-1 w-full cursor-pointer rounded-lg p-2 text-left hover:bg-white/10 focus:bg-white/10 focus:outline-hidden disabled:text-white/25"
+      className="my-1 w-full cursor-pointer rounded-lg p-2 text-start hover:bg-white/10 focus:bg-white/10 focus:outline-hidden disabled:text-white/25"
       {...props}
     >
       {children}
@@ -44,8 +44,8 @@ export const LocaleSwitcher: FC = () => {
       aria-label={content.langSwitcherLabel.value}
     >
       <MaxHeightSmoother>
-        <div className="separator min-w-[100px] items-end divide-y divide-dashed p-1">
-          <h2 className={`mb-3 font-semibold text-xl`}>{content.title} </h2>
+        <div className="separator min-w-25 items-end divide-y divide-dashed p-1">
+          <h2 className={`mb-3 text-xl font-semibold`}>{content.title} </h2>
 
           {availableLocales.map((lang) => (
             <ButtonItem
