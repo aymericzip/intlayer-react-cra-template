@@ -22,11 +22,11 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "autoprefixer": "10.7.1",
-    "intlayer": "^10.0.0-canary.0",
+    "intlayer": "canary",
     "postcss-preset-env": "11.6.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-intlayer": "^10.0.0-canary.0",
+    "react-intlayer": "canary",
     "react-router-dom": "7.18.8",
     "react-scripts": "5.0.1",
     "typescript": "^4.9.5"
@@ -34,8 +34,8 @@
   "devDependencies": {
     "@craco/craco": "7.1.0",
     "@tailwindcss/postcss": "4.3.5",
-    "intlayer-editor": "^10.0.0-canary.0",
-    "react-scripts-intlayer": "^10.0.0-canary.0",
+    "intlayer-editor": "canary",
+    "react-scripts-intlayer": "canary",
     "tailwindcss": "4.3.5"
   },
   "browserslist": {
